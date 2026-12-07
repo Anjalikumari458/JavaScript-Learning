@@ -1,0 +1,13 @@
+{
+  "name": "smart-calculator-js",
+  "version": "1.0.0",
+  "description": "JavaScript Practical Challenge - Functions, Expressions & Hoisting",
+  "scripts": {
+    "step1": "node step1-function-declarations.js",
+    "step2": "node step2-function-expressions.js",
+    "step3": "node step3-var-let-const.js",
+    "step4": "node step4-hoisting-tdz.js",
+    "step5": "node step5-smart-calculator.js",
+    "all": "node step1-function-declarations.js && node step2-function-expressions.js && node step3-var-let-const.js && node step4-hoisting-tdz.js && node step5-smart-calculator.js"
+  }
+}
